@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Architecture
+
+- App-internal backend logic uses TanStack Start server functions in `src/lib/*.functions.ts`; Lovable Cloud stores the public illustrative reference datasets, with server-only database access kept behind `*.server.ts` helpers so secrets never reach browser code.
+- This project is a copy of github.com/YUK0N7/coolbeam-climate-studio; keep imported behaviour unchanged unless the user asks, because the team's demo must stay stable.

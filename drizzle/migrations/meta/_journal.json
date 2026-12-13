@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797148196058,
+      "tag": "0000_create_illustrative_climate_datasets",
+      "breakpoints": true
+    }
+  ]
+}
