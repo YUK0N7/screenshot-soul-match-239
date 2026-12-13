@@ -33,3 +33,4 @@ use the editor.
 
 - App-internal backend logic uses TanStack Start server functions in `src/lib/*.functions.ts`; Lovable Cloud stores the public illustrative reference datasets, with server-only database access kept behind `*.server.ts` helpers so secrets never reach browser code.
 - This project is a copy of github.com/YUK0N7/coolbeam-climate-studio; keep imported behaviour unchanged unless the user asks, because the team's demo must stay stable.
+- The Heat Exposure Index formula and its classification live only in `src/lib/engine.ts` as pure functions with no UI imports; screens call them and never re-implement the formula, so the science has one tested source.
